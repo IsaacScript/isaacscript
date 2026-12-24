@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: set-matrix
-        uses: complete-ts/get-package-names@452871456b458acf4b8544205e3d8ef966061380 # v1
+        uses: complete-ts/get-package-names@de3f3b10ed6f849de08083988da6f18ca6356e6b # v1
         with:
           script-name: build
 
@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: set-matrix
-        uses: complete-ts/get-package-names@452871456b458acf4b8544205e3d8ef966061380 # v1
+        uses: complete-ts/get-package-names@de3f3b10ed6f849de08083988da6f18ca6356e6b # v1
         with:
           script-name: lint
 
@@ -68,7 +68,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: set-matrix
-        uses: complete-ts/get-package-names@452871456b458acf4b8544205e3d8ef966061380 # v1
+        uses: complete-ts/get-package-names@de3f3b10ed6f849de08083988da6f18ca6356e6b # v1
         with:
           script-name: test
 
